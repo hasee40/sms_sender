@@ -1,0 +1,92 @@
+📜 Privacy Policy for SMS Sender App
+
+Last Updated: October 29, 2025
+
+Thank you for choosing SMS Sender App (“we”, “our”, “us”).
+Your privacy is important to us. This Privacy Policy explains how we handle your information when you use our mobile application (“App”) that automatically forwards incoming text messages (SMS) to your email account via your own SMTP configuration.
+
+1. Information We Collect
+
+a. SMS Messages:
+The App reads incoming SMS messages on your device only for the purpose of forwarding them to the email address you have configured.
+
+The SMS content is not stored, shared, or uploaded to any external servers other than your chosen email provider through SMTP.
+
+We do not collect or analyze message data.
+
+b. Email Configuration (SMTP):
+You provide your own SMTP details (host, port, username, password, and recipient email address). These credentials are used only locally on your device to send emails.
+
+This information is never transmitted, stored on our servers, or shared with any third party.
+
+c. Device Permissions:
+To function properly, the App may request the following permissions:
+
+SMS Permission – to read and forward incoming messages.
+
+Internet Permission – to send messages via your configured SMTP email server.
+
+We do not access contacts, media files, location, or other personal data on your device.
+
+2. How We Use the Information
+
+The App uses the information you provide only for:
+
+Reading incoming SMS messages.
+
+Sending the SMS content to your configured email address through SMTP.
+
+Allowing you to manage forwarding settings (enable/disable, select numbers, etc.).
+
+We do not use your data for analytics, advertising, tracking, or any marketing purposes.
+
+3. Data Storage and Security
+
+All processing occurs locally on your device.
+We do not operate or connect to any backend servers.
+Your data is transmitted securely to your email provider using your provided SMTP settings.
+
+We recommend using secure email connections (SSL/TLS) to ensure message safety during transfer.
+
+4. Third-Party Access
+
+This App does not share your data with any third parties.
+Your email credentials, SMS messages, and recipient information remain private to your device and your email service provider.
+
+5. User Control and Data Deletion
+
+You can at any time:
+
+Stop message forwarding by disabling the service in the App.
+
+Clear stored SMTP data from the App settings.
+
+Uninstall the App to delete all locally stored configuration data.
+
+Once uninstalled, no user information remains accessible to us or anyone else.
+
+6. Children’s Privacy
+
+This App is not directed to individuals under 13 years of age.
+We do not knowingly collect or process personal data from children.
+
+7. Changes to This Policy
+
+We may update this Privacy Policy periodically.
+Any changes will be reflected by updating the “Last Updated” date above.
+We encourage users to review this page occasionally for any updates.
+
+8. Contact Us
+
+If you have any questions or concerns about this Privacy Policy or the App’s data handling practices, please contact us at:
+📧 appsupport@pkteam.com
+
+✅ Summary
+
+We do not collect, share, or store personal data.
+
+All SMS and email processing happens locally on your phone.
+
+You are fully in control of what data is used and how it is sent.
+
+Uninstalling the app removes all local data instantly.
